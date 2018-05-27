@@ -22,4 +22,4 @@ If you don't have a save location when you download, the program prompts you wit
 * **Order In**: also pretty self-explanatory
  ### Additional Options
 * **Enable Post Processing**: Removes unnecessary keys, empty posts, and converts the article from HTML to plain text. See [**Post Processing**](https://github.com/ASingleCabbage/TuftsDailyPostDownloader/wiki/Post-Processing) page for more details.
-* **Downloading Additional Files**: download all category and tag names and IDs. See **Getting Category and Tag Names** for more details.
+* **Downloading Additional Files**: download all category and tag names and IDs. See [**Getting Category and Tag IDs**](https://github.com/ASingleCabbage/TuftsDailyPostDownloader/wiki/Getting-Category-Tag-Name-&-ID) for more details.
