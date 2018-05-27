@@ -20,4 +20,6 @@ If you don't have a save location when you download, the program prompts you wit
 ### **Output Ordering**: specifies how the posts are ordered 
 * **Order By**: order by relevance is not available if you don't search for a term. Others are pretty self-explanatory to the point that I'm not sure what to add
 * **Order In**: also pretty self-explanatory
- 
+ ### Additional Options
+* **Enable Post Processing**: Removes unnecessary keys, empty posts, and converts the article from HTML to plain text. See **Post Processing** page for more details.
+* **Downloading Additional Files**: download all category and tag names and IDs. See **Getting Category and Tag Names** for more details.
